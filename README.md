@@ -50,6 +50,12 @@ streamlit run app.py
 
 The app will open in your browser at `http://localhost:8501`
 
+## 🚀 Live Demo
+
+🔗 Try the deployed application here:  
+'https://bit.ly/diabetes-detector-pyramid'
+
+
 ### How to Use:
 1. Enter patient data in the left sidebar
 2. View training data statistics
@@ -75,5 +81,6 @@ The app will open in your browser at `http://localhost:8501`
 This application is designed as a clinical decision support tool. It should not be used as a substitute for professional medical diagnosis. Always consult with healthcare professionals for medical advice.
 
 ## Author
+
 
 Created: February 2026
